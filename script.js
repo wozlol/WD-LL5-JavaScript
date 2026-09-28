@@ -6,50 +6,50 @@
 // ── Challenge 1: Event Information ──────────────────────────
 // Create your variables here and log each one to the console.
 
-// let eventName = "CodeFest";
-// let speakerName = "";
-// let roomNumber = 204;
-// let attendeeName = "";
+let eventName = "CodeFest";
+let speakerName = "Dr. Ava Chen";
+let roomNumber = 204;
+let attendeeName = "Joseph Wozniak";
 
-// console.log(eventName);
+console.log(eventName);
 
 
 // ── Challenge 2: Personalized Greetings ─────────────────────
 // Combine your variables with strings to build welcome messages.
 
-// console.log("Welcome " + attendeeName + " to " + eventName + "!");
-// console.log("Your session is in Room " + roomNumber + ".");
+console.log("Welcome " + attendeeName + " to " + eventName + "!");
+console.log("Your session is in Room " + roomNumber + ".");
 
 
 // ── Challenge 3: Build Functions ────────────────────────────
 // Create at least two functions and call them below.
 
-// function welcomeGuest() {
-//   console.log("Welcome to " + eventName);
-// }
+function welcomeGuest() {
+  console.log("Welcome to " + eventName);
+}
 
-// function displaySessionInfo() {
-//   console.log("Room: " + roomNumber);
-// }
+function displaySessionInfo() {
+  console.log("Room: " + roomNumber);
+}
 
-// welcomeGuest();
-// displaySessionInfo();
+welcomeGuest();
+displaySessionInfo();
 
 
 // ── Challenge 4: Alert Messages ─────────────────────────────
 // Send messages directly to the user with alert().
 
-// alert("Welcome to " + eventName + "!");
+alert("Welcome to " + eventName + "!");
 
 
 // ── Challenge 5: Attendee Counter ───────────────────────────
 // Track how many attendees have checked in.
 
-// let attendeeCount = 0;
-// console.log("Attendees: " + attendeeCount);
+let attendeeCount = 0;
+console.log("Attendees: " + attendeeCount);
 
-// attendeeCount++;
-// console.log("Attendees: " + attendeeCount);
+attendeeCount++;
+console.log("Attendees: " + attendeeCount);
 
 
 // ── 🚀 Level Up Challenges ──────────────────────────────────
@@ -57,3 +57,37 @@
 // LU2: Create variables for 3 attendees with personalized messages
 // LU3: Build a mini conference dashboard (variables + functions + console)
 // LU4: Research and demo console.warn(), console.table(), or console.info()
+
+function displaySpeaker() {
+  console.log("Speaker: " + speakerName);
+}
+
+function displayRoom() {
+  console.log("Room: " + roomNumber);
+}
+
+function displayAgenda() {
+  console.log("Agenda: Keynote, Breakout Sessions, Networking Lunch");
+}
+
+displaySpeaker();
+displayRoom();
+displayAgenda();
+
+let attendee1 = "Vanessa M.";
+let attendee2 = "Rebekah Lane";
+let attendee3 = "Elijah Stewart";
+
+console.log("Welcome " + attendee1 + " to " + eventName + "!");
+console.log("Welcome " + attendee2 + " to " + eventName + "!");
+console.log("Welcome " + attendee3 + " to " + eventName + "!");
+
+
+// ── Base Lab Steps: console.error() and alert() roll call ───
+
+console.error("This is my first JavaScript error!");
+
+alert(attendeeName);
+alert(attendee1);
+alert(attendee2);
+alert(attendee3);
